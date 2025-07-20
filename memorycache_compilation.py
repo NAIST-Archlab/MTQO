@@ -8,7 +8,7 @@ num_qubits = int(input())
 num_repeats = 100
 
 
-for k in range(5, 105, 10):
+for k in range(10, 105, 10):
 	cost_with_mems = []
 	cost_without_mems = []
 	i_with_mems = []
